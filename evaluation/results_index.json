@@ -1,0 +1,29 @@
+{
+ "n_documents": 5000,
+ "rows": [
+  {
+   "requete": "document_id = X (x20)",
+   "avec_index_ms": 10.351,
+   "sans_index_ms": 70.657,
+   "plan_avec": "EXPRESS_IXSCAN",
+   "plan_sans": "COLLSCAN",
+   "gain_x": 6.8
+  },
+  {
+   "requete": "texte contient « diabète »  ($text vs $regex)",
+   "avec_index_ms": 2.064,
+   "sans_index_ms": 55.412,
+   "plan_avec": "IXSCAN",
+   "plan_sans": "COLLSCAN",
+   "gain_x": 26.8
+  },
+  {
+   "requete": "contient une entité PHONE_NUMBER",
+   "avec_index_ms": 10.858,
+   "sans_index_ms": 12.129,
+   "plan_avec": "IXSCAN",
+   "plan_sans": "COLLSCAN",
+   "gain_x": 1.1
+  }
+ ]
+}

@@ -1,0 +1,1102 @@
+{
+ "regex": {
+  "mode": "regex",
+  "n_docs": 98,
+  "total_time_s": 0.5,
+  "avg_ms_per_doc": 5.1,
+  "metrics": {
+   "strict": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 642
+     },
+     "ADDRESS": {
+      "precision": 0.7316,
+      "recall": 0.5321,
+      "f1": 0.6161,
+      "tp": 199,
+      "fp": 73,
+      "fn": 175
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9405,
+      "f1": 0.9693,
+      "tp": 79,
+      "fp": 0,
+      "fn": 5
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 122,
+      "fp": 0,
+      "fn": 0
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 66,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.8738,
+      "recall": 0.7136,
+      "f1": 0.7857,
+      "tp": 471,
+      "fp": 68,
+      "fn": 189
+     }
+    },
+    "micro": {
+     "precision": 0.8692,
+     "recall": 0.481,
+     "f1": 0.6193,
+     "tp": 937,
+     "fp": 141,
+     "fn": 1011
+    }
+   },
+   "relaxed": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 642
+     },
+     "ADDRESS": {
+      "precision": 0.9969,
+      "recall": 0.8503,
+      "f1": 0.9177,
+      "tp": 318,
+      "fp": 1,
+      "fn": 56
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9405,
+      "f1": 0.9693,
+      "tp": 79,
+      "fp": 0,
+      "fn": 5
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 122,
+      "fp": 0,
+      "fn": 0
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 66,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.9795,
+      "recall": 0.7955,
+      "f1": 0.8779,
+      "tp": 525,
+      "fp": 11,
+      "fn": 135
+     }
+    },
+    "micro": {
+     "precision": 0.9893,
+     "recall": 0.5698,
+     "f1": 0.7231,
+     "tp": 1110,
+     "fp": 12,
+     "fn": 838
+    }
+   }
+  },
+  "recall_any_marker": {
+   "per_category": {
+    "PERSON": 0.0047,
+    "ADDRESS": 0.8529,
+    "DATE": 0.9405,
+    "PHONE_NUMBER": 1.0,
+    "EMAIL_ADDRESS": 1.0,
+    "ID_NUMBER": 0.7955
+   },
+   "micro": 0.5719
+  },
+  "preservation": {
+   "mots_non_sensibles": 32355,
+   "masques_a_tort": 23,
+   "taux_preservation": 0.9993
+  },
+  "false_negatives_top": [
+   [
+    "PERSON/PATIENT",
+    466
+   ],
+   [
+    "PERSON/DOCTOR",
+    176
+   ],
+   [
+    "ADDRESS/CITY",
+    35
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD",
+    30
+   ],
+   [
+    "ID_NUMBER/DEVICE",
+    27
+   ],
+   [
+    "ID_NUMBER/HEALTHPLAN",
+    18
+   ],
+   [
+    "ID_NUMBER/IDNUM",
+    17
+   ],
+   [
+    "ID_NUMBER/USERNAME",
+    15
+   ],
+   [
+    "ADDRESS/STATE",
+    13
+   ],
+   [
+    "ID_NUMBER/LICENSE",
+    9
+   ],
+   [
+    "ID_NUMBER/VEHICLE",
+    8
+   ],
+   [
+    "ID_NUMBER/ACCOUNT",
+    6
+   ],
+   [
+    "ID_NUMBER/BIOID",
+    5
+   ],
+   [
+    "DATE/DATE",
+    5
+   ],
+   [
+    "ADDRESS/STREET",
+    4
+   ]
+  ],
+  "fn_formes": [
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaa",
+    40
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaa",
+    39
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaa",
+    38
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaa",
+    37
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaa",
+    31
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaaaa",
+    27
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaaaaa",
+    17
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaa",
+    15
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaaaa",
+    15
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aa aaaa",
+    15
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaa",
+    14
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaaa",
+    14
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaaaa",
+    14
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaaa",
+    12
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaaa",
+    11
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaa",
+    11
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaaa Aaaaaa",
+    11
+   ],
+   [
+    "PERSON/PATIENT: Aaa Aaaa",
+    11
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaa",
+    11
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaaa",
+    10
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaaaaa",
+    10
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaa",
+    9
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaaaa",
+    9
+   ],
+   [
+    "ID_NUMBER/IDNUM: Aaaaa 9999",
+    9
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaa",
+    8
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaa",
+    8
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaaa",
+    8
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaaa",
+    8
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aa Aaaaaa",
+    8
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaaa Aaaaaa",
+    7
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaa",
+    7
+   ],
+   [
+    "ADDRESS/STATE: 99",
+    7
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaaaa",
+    7
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaa",
+    7
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaaaa Aaaaa",
+    7
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaaaa",
+    6
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaa",
+    6
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaaaa",
+    6
+   ],
+   [
+    "ID_NUMBER/DEVICE: 9999 99999",
+    6
+   ],
+   [
+    "ID_NUMBER/USERNAME: aaaaaa",
+    5
+   ]
+  ],
+  "fp_top": [
+   [
+    "identifiant",
+    2
+   ],
+   [
+    "xd1tmiioa",
+    2
+   ],
+   [
+    "40372-119r",
+    1
+   ],
+   [
+    "traitement",
+    1
+   ],
+   [
+    "d4 inconnu",
+    1
+   ],
+   [
+    "u2191wbc",
+    1
+   ],
+   [
+    "d4",
+    1
+   ],
+   [
+    "reconnu par",
+    1
+   ]
+  ],
+  "fp_by_type": [
+   [
+    "ID_NUMBER",
+    9
+   ],
+   [
+    "ADDRESS",
+    1
+   ]
+  ],
+  "fp_examples": [
+   [
+    "ID_NUMBER",
+    "40372-119r"
+   ],
+   [
+    "ID_NUMBER",
+    "Identifiant"
+   ],
+   [
+    "ID_NUMBER",
+    "Identifiant"
+   ],
+   [
+    "ADDRESS",
+    "Traitement"
+   ],
+   [
+    "ID_NUMBER",
+    "D4 inconnu"
+   ],
+   [
+    "ID_NUMBER",
+    "u2191WBC"
+   ],
+   [
+    "ID_NUMBER",
+    "D4"
+   ],
+   [
+    "ID_NUMBER",
+    "XD1tMiIOa"
+   ],
+   [
+    "ID_NUMBER",
+    "XD1tMiIOa"
+   ],
+   [
+    "ID_NUMBER",
+    "reconnu par"
+   ]
+  ]
+ },
+ "nlp+regex": {
+  "mode": "nlp+regex",
+  "n_docs": 98,
+  "total_time_s": 11.06,
+  "avg_ms_per_doc": 112.8,
+  "metrics": {
+   "strict": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.9046,
+      "recall": 0.9159,
+      "f1": 0.9102,
+      "tp": 588,
+      "fp": 62,
+      "fn": 54
+     },
+     "ADDRESS": {
+      "precision": 0.711,
+      "recall": 0.6578,
+      "f1": 0.6833,
+      "tp": 246,
+      "fp": 100,
+      "fn": 128
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9405,
+      "f1": 0.9693,
+      "tp": 79,
+      "fp": 0,
+      "fn": 5
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 122,
+      "fp": 0,
+      "fn": 0
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 66,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.8755,
+      "recall": 0.7136,
+      "f1": 0.7863,
+      "tp": 471,
+      "fp": 67,
+      "fn": 189
+     }
+    },
+    "micro": {
+     "precision": 0.8728,
+     "recall": 0.807,
+     "f1": 0.8386,
+     "tp": 1572,
+     "fp": 229,
+     "fn": 376
+    }
+   },
+   "relaxed": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.9402,
+      "recall": 0.9548,
+      "f1": 0.9474,
+      "tp": 613,
+      "fp": 39,
+      "fn": 29
+     },
+     "ADDRESS": {
+      "precision": 0.8579,
+      "recall": 0.8235,
+      "f1": 0.8404,
+      "tp": 308,
+      "fp": 51,
+      "fn": 66
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9405,
+      "f1": 0.9693,
+      "tp": 79,
+      "fp": 0,
+      "fn": 5
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 122,
+      "fp": 0,
+      "fn": 0
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 66,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.9813,
+      "recall": 0.7955,
+      "f1": 0.8787,
+      "tp": 525,
+      "fp": 10,
+      "fn": 135
+     }
+    },
+    "micro": {
+     "precision": 0.9448,
+     "recall": 0.8794,
+     "f1": 0.9109,
+     "tp": 1713,
+     "fp": 100,
+     "fn": 235
+    }
+   }
+  },
+  "recall_any_marker": {
+   "per_category": {
+    "PERSON": 0.9688,
+    "ADDRESS": 0.8476,
+    "DATE": 0.9405,
+    "PHONE_NUMBER": 1.0,
+    "EMAIL_ADDRESS": 1.0,
+    "ID_NUMBER": 0.8273
+   },
+   "micro": 0.8994
+  },
+  "preservation": {
+   "mots_non_sensibles": 32355,
+   "masques_a_tort": 103,
+   "taux_preservation": 0.9968
+  },
+  "false_negatives_top": [
+   [
+    "ID_NUMBER/MEDICALRECORD",
+    30
+   ],
+   [
+    "ID_NUMBER/DEVICE",
+    27
+   ],
+   [
+    "ADDRESS/ZIP",
+    25
+   ],
+   [
+    "ID_NUMBER/HEALTHPLAN",
+    18
+   ],
+   [
+    "ID_NUMBER/IDNUM",
+    17
+   ],
+   [
+    "PERSON/PATIENT",
+    17
+   ],
+   [
+    "ADDRESS/STATE",
+    15
+   ],
+   [
+    "ID_NUMBER/USERNAME",
+    15
+   ],
+   [
+    "ADDRESS/CITY",
+    13
+   ],
+   [
+    "PERSON/DOCTOR",
+    12
+   ],
+   [
+    "ADDRESS/COUNTRY",
+    9
+   ],
+   [
+    "ID_NUMBER/LICENSE",
+    9
+   ],
+   [
+    "ID_NUMBER/VEHICLE",
+    8
+   ],
+   [
+    "ID_NUMBER/ACCOUNT",
+    6
+   ],
+   [
+    "ID_NUMBER/BIOID",
+    5
+   ]
+  ],
+  "fn_formes": [
+   [
+    "ADDRESS/ZIP: 9999",
+    25
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaa",
+    11
+   ],
+   [
+    "ID_NUMBER/IDNUM: Aaaaa 9999",
+    9
+   ],
+   [
+    "ADDRESS/COUNTRY: Aaaaaa",
+    7
+   ],
+   [
+    "ADDRESS/STATE: 99",
+    7
+   ],
+   [
+    "ID_NUMBER/DEVICE: 9999 99999",
+    6
+   ],
+   [
+    "ID_NUMBER/USERNAME: aaaaaa",
+    5
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaaaa Aaaaa",
+    5
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 9999 99999",
+    4
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: AAa 999aaa",
+    4
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: AAaA aaaaa",
+    4
+   ],
+   [
+    "ADDRESS/CITY: Aaaaa",
+    3
+   ],
+   [
+    "DATE/DATE: 9999",
+    3
+   ],
+   [
+    "ID_NUMBER/DEVICE: AaAAA AAaa",
+    2
+   ],
+   [
+    "ID_NUMBER/IDNUM: aa AaaAaaa",
+    2
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: AAaA 99999",
+    2
+   ],
+   [
+    "ADDRESS/CITY: Aaaaaaa",
+    2
+   ],
+   [
+    "ADDRESS/CITY: Aa Aaaaaaa-a'Aaaaaa",
+    2
+   ],
+   [
+    "ADDRESS/COUNTRY: Aaaaaaaa",
+    2
+   ],
+   [
+    "ID_NUMBER/ACCOUNT: AAA 99999a",
+    2
+   ],
+   [
+    "ID_NUMBER/USERNAME: AAaAAAAA",
+    2
+   ],
+   [
+    "ID_NUMBER/DEVICE: 99-99999aa",
+    2
+   ],
+   [
+    "ID_NUMBER/VEHICLE: 99-9999A",
+    2
+   ],
+   [
+    "ID_NUMBER/ACCOUNT: aa AAaAaaa",
+    2
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaaaaa",
+    2
+   ],
+   [
+    "ID_NUMBER/DEVICE: 99999 aaaa",
+    2
+   ],
+   [
+    "ID_NUMBER/DEVICE: 999999 99a",
+    2
+   ],
+   [
+    "ID_NUMBER/ACCOUNT: aaAaaa 999",
+    2
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 999 999999",
+    2
+   ],
+   [
+    "ID_NUMBER/LICENSE: 999999 999",
+    2
+   ],
+   [
+    "ID_NUMBER/IDNUM: AAAa aAAAA",
+    2
+   ],
+   [
+    "ID_NUMBER/DEVICE: aAAa 99aaA",
+    2
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 9999 9999A",
+    2
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaa",
+    2
+   ],
+   [
+    "ID_NUMBER/BIOID: 9999 99AaA",
+    1
+   ],
+   [
+    "ID_NUMBER/HEALTHPLAN: 9aaaAA",
+    1
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: AAAaAA-aaa",
+    1
+   ],
+   [
+    "ADDRESS/STATE: AaaaaaaAaaaa",
+    1
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaaa",
+    1
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 999999-aAa",
+    1
+   ]
+  ],
+  "fp_top": [
+   [
+    "hypertension",
+    2
+   ],
+   [
+    "infarctus",
+    2
+   ],
+   [
+    "identifiant",
+    2
+   ],
+   [
+    "karl storz",
+    2
+   ],
+   [
+    "admission",
+    2
+   ],
+   [
+    "xd1tmiioa",
+    2
+   ],
+   [
+    "clinique de la mémoire",
+    2
+   ],
+   [
+    "brooke",
+    2
+   ],
+   [
+    "pneumocystis carinii",
+    1
+   ],
+   [
+    "hash bioid",
+    1
+   ],
+   [
+    "diabète",
+    1
+   ],
+   [
+    "phosphatase",
+    1
+   ],
+   [
+    "créatinine",
+    1
+   ],
+   [
+    "protéinurie",
+    1
+   ],
+   [
+    "foie",
+    1
+   ],
+   [
+    "moelle osseuse",
+    1
+   ],
+   [
+    "masse rectosigmoïde palpable",
+    1
+   ],
+   [
+    "vertiges",
+    1
+   ],
+   [
+    "bartonella",
+    1
+   ],
+   [
+    "histoplasma capsulatum",
+    1
+   ],
+   [
+    "toxocara",
+    1
+   ],
+   [
+    "40372-119r",
+    1
+   ],
+   [
+    "femme",
+    1
+   ],
+   [
+    "cci luminal b",
+    1
+   ],
+   [
+    "rhabdomyolyse",
+    1
+   ]
+  ],
+  "fp_by_type": [
+   [
+    "ADDRESS",
+    39
+   ],
+   [
+    "PERSON",
+    12
+   ],
+   [
+    "ID_NUMBER",
+    9
+   ]
+  ],
+  "fp_examples": [
+   [
+    "ADDRESS",
+    "Pneumocystis carinii"
+   ],
+   [
+    "PERSON",
+    "Hash BioID"
+   ],
+   [
+    "ADDRESS",
+    "Hypertension"
+   ],
+   [
+    "ADDRESS",
+    "Diabète"
+   ],
+   [
+    "ADDRESS",
+    "Phosphatase"
+   ],
+   [
+    "ADDRESS",
+    "Créatinine"
+   ],
+   [
+    "ADDRESS",
+    "Protéinurie"
+   ],
+   [
+    "ADDRESS",
+    "Foie"
+   ],
+   [
+    "ADDRESS",
+    "Moelle osseuse"
+   ],
+   [
+    "PERSON",
+    "Masse rectosigmoïde palpable"
+   ],
+   [
+    "ADDRESS",
+    "Vertiges"
+   ],
+   [
+    "PERSON",
+    "Infarctus"
+   ],
+   [
+    "PERSON",
+    "Infarctus"
+   ],
+   [
+    "ADDRESS",
+    "Bartonella"
+   ],
+   [
+    "ADDRESS",
+    "Histoplasma capsulatum"
+   ],
+   [
+    "ADDRESS",
+    "Toxocara"
+   ],
+   [
+    "ID_NUMBER",
+    "40372-119r"
+   ],
+   [
+    "ID_NUMBER",
+    "Identifiant"
+   ],
+   [
+    "ID_NUMBER",
+    "Identifiant"
+   ],
+   [
+    "ADDRESS",
+    "Femme"
+   ],
+   [
+    "ADDRESS",
+    "CCI luminal B"
+   ],
+   [
+    "PERSON",
+    "Rhabdomyolyse"
+   ],
+   [
+    "ADDRESS",
+    "Traitement"
+   ],
+   [
+    "ID_NUMBER",
+    "D4 inconnu"
+   ],
+   [
+    "ID_NUMBER",
+    "u2191WBC"
+   ],
+   [
+    "ID_NUMBER",
+    "D4"
+   ],
+   [
+    "PERSON",
+    "Karl Storz"
+   ],
+   [
+    "ADDRESS",
+    "Utilisateur"
+   ],
+   [
+    "PERSON",
+    "Nie"
+   ],
+   [
+    "ADDRESS",
+    "Acromégalie"
+   ],
+   [
+    "PERSON",
+    "Karl Storz"
+   ],
+   [
+    "ADDRESS",
+    "Hypertension"
+   ],
+   [
+    "ADDRESS",
+    "Tachypnée"
+   ],
+   [
+    "ADDRESS",
+    "Anémie"
+   ],
+   [
+    "ADDRESS",
+    "Leucocytose"
+   ],
+   [
+    "PERSON",
+    "Artère"
+   ],
+   [
+    "ADDRESS",
+    "Décélérations"
+   ],
+   [
+    "ADDRESS",
+    "Admission"
+   ],
+   [
+    "ADDRESS",
+    "Admission"
+   ],
+   [
+    "ID_NUMBER",
+    "XD1tMiIOa"
+   ]
+  ]
+ }
+}

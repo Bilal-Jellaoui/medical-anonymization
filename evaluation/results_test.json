@@ -1,0 +1,1274 @@
+{
+ "regex": {
+  "mode": "regex",
+  "n_docs": 300,
+  "total_time_s": 1.4,
+  "avg_ms_per_doc": 4.7,
+  "metrics": {
+   "strict": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1879
+     },
+     "ADDRESS": {
+      "precision": 0.7146,
+      "recall": 0.4962,
+      "f1": 0.5857,
+      "tp": 591,
+      "fp": 236,
+      "fn": 600
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9726,
+      "f1": 0.9861,
+      "tp": 284,
+      "fp": 0,
+      "fn": 8
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 0.9975,
+      "f1": 0.9988,
+      "tp": 401,
+      "fp": 0,
+      "fn": 1
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 212,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.8992,
+      "recall": 0.7359,
+      "f1": 0.8094,
+      "tp": 1597,
+      "fp": 179,
+      "fn": 573
+     }
+    },
+    "micro": {
+     "precision": 0.8814,
+     "recall": 0.502,
+     "f1": 0.6396,
+     "tp": 3085,
+     "fp": 415,
+     "fn": 3061
+    }
+   },
+   "relaxed": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1879
+     },
+     "ADDRESS": {
+      "precision": 0.9908,
+      "recall": 0.8136,
+      "f1": 0.8935,
+      "tp": 969,
+      "fp": 9,
+      "fn": 222
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9726,
+      "f1": 0.9861,
+      "tp": 284,
+      "fp": 0,
+      "fn": 8
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 0.9975,
+      "f1": 0.9988,
+      "tp": 401,
+      "fp": 0,
+      "fn": 1
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 212,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.9814,
+      "recall": 0.8005,
+      "f1": 0.8817,
+      "tp": 1737,
+      "fp": 33,
+      "fn": 433
+     }
+    },
+    "micro": {
+     "precision": 0.9885,
+     "recall": 0.5862,
+     "f1": 0.736,
+     "tp": 3603,
+     "fp": 42,
+     "fn": 2543
+    }
+   }
+  },
+  "recall_any_marker": {
+   "per_category": {
+    "PERSON": 0.0032,
+    "ADDRESS": 0.8153,
+    "DATE": 0.9726,
+    "PHONE_NUMBER": 1.0,
+    "EMAIL_ADDRESS": 1.0,
+    "ID_NUMBER": 0.8014
+   },
+   "micro": 0.588
+  },
+  "preservation": {
+   "mots_non_sensibles": 101313,
+   "masques_a_tort": 66,
+   "taux_preservation": 0.9993
+  },
+  "false_negatives_top": [
+   [
+    "PERSON/PATIENT",
+    1363
+   ],
+   [
+    "PERSON/DOCTOR",
+    516
+   ],
+   [
+    "ADDRESS/CITY",
+    132
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD",
+    85
+   ],
+   [
+    "ID_NUMBER/DEVICE",
+    65
+   ],
+   [
+    "ID_NUMBER/VEHICLE",
+    55
+   ],
+   [
+    "ID_NUMBER/USERNAME",
+    54
+   ],
+   [
+    "ID_NUMBER/HEALTHPLAN",
+    49
+   ],
+   [
+    "ADDRESS/STATE",
+    42
+   ],
+   [
+    "ID_NUMBER/IDNUM",
+    37
+   ],
+   [
+    "ID_NUMBER/LICENSE",
+    32
+   ],
+   [
+    "ID_NUMBER/ACCOUNT",
+    30
+   ],
+   [
+    "ID_NUMBER/BIOID",
+    26
+   ],
+   [
+    "ADDRESS/ZIP",
+    24
+   ],
+   [
+    "ADDRESS/STREET",
+    21
+   ]
+  ],
+  "fn_formes": [
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaa",
+    104
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaa",
+    92
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaa",
+    89
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaa",
+    70
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaaa",
+    68
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaa",
+    65
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaaa",
+    59
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaa",
+    51
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaa",
+    50
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaa",
+    49
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaa",
+    48
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaa",
+    48
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaaa",
+    43
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaaa Aaaaaaa",
+    42
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaaaa",
+    38
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaaa",
+    34
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaaaaa",
+    34
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaa",
+    34
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaaa",
+    31
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaa",
+    31
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaaaaa",
+    30
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaa",
+    30
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaaa",
+    29
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaa",
+    29
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaaa",
+    28
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaaaa",
+    25
+   ],
+   [
+    "PERSON/PATIENT: Aaa Aaaa",
+    25
+   ],
+   [
+    "ADDRESS/ZIP: 9999",
+    23
+   ],
+   [
+    "PERSON/PATIENT: Aaa Aaaaaa",
+    23
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaaa Aaaaaaaa",
+    22
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaa",
+    22
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaaaa Aaaaaa",
+    22
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaaaaa",
+    21
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaaaaa",
+    20
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaaaaa",
+    18
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaaa Aaaaaaa",
+    18
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaa Aaaa",
+    17
+   ],
+   [
+    "ADDRESS/CITY: Aaaaaaaa",
+    16
+   ],
+   [
+    "ADDRESS/CITY: Aaaaaaa",
+    16
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaa",
+    16
+   ]
+  ],
+  "fp_top": [
+   [
+    "u2022observation",
+    2
+   ],
+   [
+    "104 eu",
+    2
+   ],
+   [
+    "ca-125",
+    2
+   ],
+   [
+    "80 bpm",
+    2
+   ],
+   [
+    "20 ou",
+    2
+   ],
+   [
+    "consultation",
+    1
+   ],
+   [
+    "owiv8suke",
+    1
+   ],
+   [
+    "jl71dt",
+    1
+   ],
+   [
+    "88",
+    1
+   ],
+   [
+    "u2022signes",
+    1
+   ],
+   [
+    "u2022sujet",
+    1
+   ],
+   [
+    "u2022extra",
+    1
+   ],
+   [
+    "u2022licence",
+    1
+   ],
+   [
+    "u2022fax",
+    1
+   ],
+   [
+    "u2022id",
+    1
+   ],
+   [
+    "u2022url",
+    1
+   ],
+   [
+    "u2022zip",
+    1
+   ],
+   [
+    "signaler",
+    1
+   ],
+   [
+    "usgz",
+    1
+   ],
+   [
+    "fournie",
+    1
+   ],
+   [
+    "102 bpm",
+    1
+   ],
+   [
+    "à",
+    1
+   ],
+   [
+    "stable",
+    1
+   ],
+   [
+    "88 bpm",
+    1
+   ],
+   [
+    "86 bpm",
+    1
+   ]
+  ],
+  "fp_by_type": [
+   [
+    "ID_NUMBER",
+    29
+   ],
+   [
+    "ADDRESS",
+    7
+   ]
+  ],
+  "fp_examples": [
+   [
+    "ADDRESS",
+    "Consultation"
+   ],
+   [
+    "ID_NUMBER",
+    "owIv8SUke"
+   ],
+   [
+    "ID_NUMBER",
+    "jL71Dt"
+   ],
+   [
+    "ADDRESS",
+    "88"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Signes"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Observation"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Observation"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Sujet"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Extra"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Licence"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Fax"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022ID"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022URL"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Zip"
+   ],
+   [
+    "ID_NUMBER",
+    "104 EU"
+   ],
+   [
+    "ADDRESS",
+    "Signaler"
+   ],
+   [
+    "ID_NUMBER",
+    "UsgZ"
+   ],
+   [
+    "ID_NUMBER",
+    "fournie"
+   ],
+   [
+    "ID_NUMBER",
+    "102 BPM"
+   ],
+   [
+    "ADDRESS",
+    "À"
+   ],
+   [
+    "ID_NUMBER",
+    "CA-125"
+   ],
+   [
+    "ID_NUMBER",
+    "CA-125"
+   ],
+   [
+    "ADDRESS",
+    "Stable"
+   ],
+   [
+    "ID_NUMBER",
+    "80 BPM"
+   ],
+   [
+    "ID_NUMBER",
+    "20 OU"
+   ],
+   [
+    "ID_NUMBER",
+    "88 BPM"
+   ],
+   [
+    "ID_NUMBER",
+    "86 BPM"
+   ],
+   [
+    "ID_NUMBER",
+    "87 BPM"
+   ],
+   [
+    "ID_NUMBER",
+    "20 OU"
+   ],
+   [
+    "ID_NUMBER",
+    "104 EU"
+   ],
+   [
+    "ID_NUMBER",
+    "90 BPM"
+   ],
+   [
+    "ID_NUMBER",
+    "444 cellules"
+   ],
+   [
+    "ADDRESS",
+    "Sous"
+   ],
+   [
+    "ADDRESS",
+    "Asymptomatique"
+   ],
+   [
+    "ID_NUMBER",
+    "80 BPM"
+   ],
+   [
+    "ID_NUMBER",
+    "158 mOsm"
+   ]
+  ]
+ },
+ "nlp+regex": {
+  "mode": "nlp+regex",
+  "n_docs": 300,
+  "total_time_s": 25.94,
+  "avg_ms_per_doc": 86.5,
+  "metrics": {
+   "strict": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.9026,
+      "recall": 0.9324,
+      "f1": 0.9173,
+      "tp": 1752,
+      "fp": 189,
+      "fn": 127
+     },
+     "ADDRESS": {
+      "precision": 0.6883,
+      "recall": 0.6322,
+      "f1": 0.6591,
+      "tp": 753,
+      "fp": 341,
+      "fn": 438
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9726,
+      "f1": 0.9861,
+      "tp": 284,
+      "fp": 0,
+      "fn": 8
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 0.9975,
+      "f1": 0.9988,
+      "tp": 401,
+      "fp": 0,
+      "fn": 1
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 212,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.9003,
+      "recall": 0.7364,
+      "f1": 0.8101,
+      "tp": 1598,
+      "fp": 177,
+      "fn": 572
+     }
+    },
+    "micro": {
+     "precision": 0.8761,
+     "recall": 0.8135,
+     "f1": 0.8437,
+     "tp": 5000,
+     "fp": 707,
+     "fn": 1146
+    }
+   },
+   "relaxed": {
+    "per_category": {
+     "PERSON": {
+      "precision": 0.9266,
+      "recall": 0.9542,
+      "f1": 0.9402,
+      "tp": 1793,
+      "fp": 142,
+      "fn": 86
+     },
+     "ADDRESS": {
+      "precision": 0.8527,
+      "recall": 0.8212,
+      "f1": 0.8366,
+      "tp": 978,
+      "fp": 169,
+      "fn": 213
+     },
+     "DATE": {
+      "precision": 1.0,
+      "recall": 0.9726,
+      "f1": 0.9861,
+      "tp": 284,
+      "fp": 0,
+      "fn": 8
+     },
+     "PHONE_NUMBER": {
+      "precision": 1.0,
+      "recall": 0.9975,
+      "f1": 0.9988,
+      "tp": 401,
+      "fp": 0,
+      "fn": 1
+     },
+     "EMAIL_ADDRESS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 212,
+      "fp": 0,
+      "fn": 0
+     },
+     "ID_NUMBER": {
+      "precision": 0.9814,
+      "recall": 0.8005,
+      "f1": 0.8817,
+      "tp": 1737,
+      "fp": 33,
+      "fn": 433
+     }
+    },
+    "micro": {
+     "precision": 0.9402,
+     "recall": 0.8794,
+     "f1": 0.9088,
+     "tp": 5405,
+     "fp": 344,
+     "fn": 741
+    }
+   }
+  },
+  "recall_any_marker": {
+   "per_category": {
+    "PERSON": 0.9627,
+    "ADDRESS": 0.8405,
+    "DATE": 0.9726,
+    "PHONE_NUMBER": 1.0,
+    "EMAIL_ADDRESS": 1.0,
+    "ID_NUMBER": 0.8147
+   },
+   "micro": 0.891
+  },
+  "preservation": {
+   "mots_non_sensibles": 101313,
+   "masques_a_tort": 367,
+   "taux_preservation": 0.9964
+  },
+  "false_negatives_top": [
+   [
+    "ADDRESS/ZIP",
+    85
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD",
+    85
+   ],
+   [
+    "ID_NUMBER/DEVICE",
+    65
+   ],
+   [
+    "ID_NUMBER/VEHICLE",
+    55
+   ],
+   [
+    "ID_NUMBER/USERNAME",
+    54
+   ],
+   [
+    "ID_NUMBER/HEALTHPLAN",
+    49
+   ],
+   [
+    "PERSON/PATIENT",
+    49
+   ],
+   [
+    "ADDRESS/CITY",
+    45
+   ],
+   [
+    "ADDRESS/STATE",
+    40
+   ],
+   [
+    "PERSON/DOCTOR",
+    37
+   ],
+   [
+    "ID_NUMBER/IDNUM",
+    37
+   ],
+   [
+    "ID_NUMBER/LICENSE",
+    32
+   ],
+   [
+    "ID_NUMBER/ACCOUNT",
+    30
+   ],
+   [
+    "ID_NUMBER/BIOID",
+    26
+   ],
+   [
+    "ADDRESS/STREET",
+    23
+   ]
+  ],
+  "fn_formes": [
+   [
+    "ADDRESS/ZIP: 9999",
+    84
+   ],
+   [
+    "ADDRESS/COUNTRY: Aaaaaa",
+    14
+   ],
+   [
+    "ADDRESS/STATE: 99",
+    14
+   ],
+   [
+    "PERSON/PATIENT: Aaaa Aaaaa",
+    12
+   ],
+   [
+    "ID_NUMBER/USERNAME: aaaaaa",
+    11
+   ],
+   [
+    "ADDRESS/CITY: Aaaaaaaa",
+    11
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaaaa",
+    10
+   ],
+   [
+    "ID_NUMBER/DEVICE: 999999-999",
+    7
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaaa",
+    7
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 999999-999",
+    6
+   ],
+   [
+    "PERSON/DOCTOR: Aaaa Aaaaa",
+    6
+   ],
+   [
+    "ID_NUMBER/VEHICLE: AAA 999",
+    5
+   ],
+   [
+    "ID_NUMBER/IDNUM: AAaaAA AAa",
+    5
+   ],
+   [
+    "DATE/DATE: '99",
+    5
+   ],
+   [
+    "PERSON/DOCTOR: Aaaaaa Aaaaa",
+    5
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 999999 999",
+    5
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 9999 999AA",
+    5
+   ],
+   [
+    "ID_NUMBER/USERNAME: AAaaAAAA",
+    4
+   ],
+   [
+    "ID_NUMBER/USERNAME: Aaaaaaa",
+    4
+   ],
+   [
+    "ADDRESS/STATE: AAAAA",
+    4
+   ],
+   [
+    "ID_NUMBER/VEHICLE: 9AAA999",
+    4
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 99 9999AAA",
+    4
+   ],
+   [
+    "ID_NUMBER/IDNUM: 999-99999a",
+    4
+   ],
+   [
+    "ID_NUMBER/VEHICLE: 999AAA",
+    4
+   ],
+   [
+    "ADDRESS/CITY: Aaaaaa aa Aaaaaaaa",
+    4
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: 9999-999Aa",
+    4
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: aA-999AAAa",
+    4
+   ],
+   [
+    "ID_NUMBER/MEDICALRECORD: aaaa AAAaa",
+    4
+   ],
+   [
+    "ID_NUMBER/IDNUM: aa AAAAAAA",
+    4
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaaa Aaaaaaaaaa",
+    4
+   ],
+   [
+    "ADDRESS/STATE: AA",
+    4
+   ],
+   [
+    "ID_NUMBER/VEHICLE: 9-99999A",
+    4
+   ],
+   [
+    "ID_NUMBER/VEHICLE: 999 9AA",
+    4
+   ],
+   [
+    "PERSON/PATIENT: Aaaaa Aaaaa",
+    4
+   ],
+   [
+    "ID_NUMBER/VEHICLE: A99 9AA",
+    3
+   ],
+   [
+    "ID_NUMBER/VEHICLE: 99-99999",
+    3
+   ],
+   [
+    "ID_NUMBER/DEVICE: 99999 9999",
+    3
+   ],
+   [
+    "PERSON/PATIENT: Aaaaaa Aaaaaa",
+    3
+   ],
+   [
+    "ADDRESS/COUNTRY: Aaaaaaaa",
+    3
+   ],
+   [
+    "ID_NUMBER/DEVICE: AAAa aaaAA",
+    3
+   ]
+  ],
+  "fp_top": [
+   [
+    "continuer",
+    7
+   ],
+   [
+    "fluides iv",
+    6
+   ],
+   [
+    "initier",
+    3
+   ],
+   [
+    "saturation",
+    3
+   ],
+   [
+    "nie",
+    3
+   ],
+   [
+    "kernig",
+    3
+   ],
+   [
+    "ringer",
+    3
+   ],
+   [
+    "lésion",
+    3
+   ],
+   [
+    "pied de page",
+    3
+   ],
+   [
+    "wernicke",
+    2
+   ],
+   [
+    "hgb",
+    2
+   ],
+   [
+    "coumadin",
+    2
+   ],
+   [
+    "resp",
+    2
+   ],
+   [
+    "u2022observation",
+    2
+   ],
+   [
+    "anémie",
+    2
+   ],
+   [
+    "achille",
+    2
+   ],
+   [
+    "104 eu",
+    2
+   ],
+   [
+    "pneumoencéphalie",
+    2
+   ],
+   [
+    "n. meningitidis",
+    2
+   ],
+   [
+    "antoni a",
+    2
+   ],
+   [
+    "ca-125",
+    2
+   ],
+   [
+    "antibiotiques",
+    2
+   ],
+   [
+    "signature",
+    2
+   ],
+   [
+    "sylvius",
+    2
+   ],
+   [
+    "hess",
+    2
+   ]
+  ],
+  "fp_by_type": [
+   [
+    "ADDRESS",
+    145
+   ],
+   [
+    "PERSON",
+    91
+   ],
+   [
+    "ID_NUMBER",
+    29
+   ]
+  ],
+  "fp_examples": [
+   [
+    "ADDRESS",
+    "Jaunisse"
+   ],
+   [
+    "ADDRESS",
+    "Consultation"
+   ],
+   [
+    "ADDRESS",
+    "Initier"
+   ],
+   [
+    "PERSON",
+    "Pemphigoïde gestationis"
+   ],
+   [
+    "PERSON",
+    "Rédigée"
+   ],
+   [
+    "PERSON",
+    "Grattage du Docteur"
+   ],
+   [
+    "ADDRESS",
+    "Contacter"
+   ],
+   [
+    "PERSON",
+    "Garder"
+   ],
+   [
+    "ID_NUMBER",
+    "owIv8SUke"
+   ],
+   [
+    "ID_NUMBER",
+    "jL71Dt"
+   ],
+   [
+    "ADDRESS",
+    "Souple"
+   ],
+   [
+    "PERSON",
+    "Wernicke"
+   ],
+   [
+    "PERSON",
+    "Wernicke"
+   ],
+   [
+    "ADDRESS",
+    "Grande"
+   ],
+   [
+    "PERSON",
+    "Hgb"
+   ],
+   [
+    "ADDRESS",
+    "Coumadin"
+   ],
+   [
+    "PERSON",
+    "Multivitamine"
+   ],
+   [
+    "ADDRESS",
+    "Resp"
+   ],
+   [
+    "PERSON",
+    "Fièvre"
+   ],
+   [
+    "PERSON",
+    "Bactroban"
+   ],
+   [
+    "ADDRESS",
+    "Saturation"
+   ],
+   [
+    "ADDRESS",
+    "88"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Signes"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Observation"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Observation"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Sujet"
+   ],
+   [
+    "ADDRESS",
+    "Mélatonine"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Extra"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Licence"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Fax"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022ID"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022URL"
+   ],
+   [
+    "ID_NUMBER",
+    "u2022Zip"
+   ],
+   [
+    "ADDRESS",
+    "Anémie"
+   ],
+   [
+    "ADDRESS",
+    "Signalements"
+   ],
+   [
+    "PERSON",
+    "Désorientation antérieure"
+   ],
+   [
+    "ADDRESS",
+    "Généticien"
+   ],
+   [
+    "ADDRESS",
+    "Coordonnées"
+   ],
+   [
+    "PERSON",
+    "Achille"
+   ],
+   [
+    "PERSON",
+    "Ptosis"
+   ]
+  ]
+ }
+}

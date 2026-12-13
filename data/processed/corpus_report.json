@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "annotations": 20450,
+    "dropped_offset_mismatch": 32
+  },
+  "tuning_docs": 98,
+  "test_docs": 300,
+  "test_gold_by_category": {
+    "PERSON": 1879,
+    "OUT_OF_SCOPE": 1033,
+    "ID_NUMBER": 2170,
+    "PHONE_NUMBER": 402,
+    "DATE": 292,
+    "ADDRESS": 1191,
+    "EMAIL_ADDRESS": 212
+  }
+}
