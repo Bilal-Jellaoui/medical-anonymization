@@ -163,3 +163,4 @@ documents de test dupliqués : les temps sont fiables, la diversité des donnée
 6. Exporter en JSON/CSV ; page *Évaluation* : métriques mesurées.
 
 Formats acceptés à l'import : TXT, PDF textuel, et JSON : un objet ou une liste d'objets `{"document_id", "document_type", "text"}`.
+- Interface Streamlit (app.py, pages/, ui_common.py) : Bilal Jellaoui
