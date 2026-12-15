@@ -194,6 +194,9 @@ def _resolve_overlaps(results: list[RecognizerResult]) -> list[RecognizerResult]
 def detect(text: str, mode: str = "nlp+regex") -> list[RecognizerResult]:
     if mode not in MODES:
         raise ValueError(f"mode doit être l'un de {MODES}")
+    # Empty input is a no-op; avoid loading the French NLP model unnecessarily.
+    if not text or not text.strip():
+        return []
     if mode == "regex":
         raw = [r for rec in _regex_only() for r in rec.analyze(text, [], None)]
     else:
