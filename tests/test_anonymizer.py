@@ -64,6 +64,20 @@ def test_texte_vide_et_mode_invalide():
         anonymize("x", "inconnu")
 
 
+def test_texte_vide_n_initialise_pas_spacy(monkeypatch):
+    import anonymization.anonymizer as module
+
+    def unexpected_analyzer():
+        pytest.fail("spaCy ne doit pas être chargé pour un texte vide")
+
+    monkeypatch.setattr(module, "_analyzer", unexpected_analyzer)
+    result = anonymize("   ", "nlp+regex")
+
+    assert result["anonymized_text"] == "   "
+    assert result["detected_entities"] == []
+    assert result["statistics"]["total_entities"] == 0
+
+
 def test_apply_replacements_apres_verification():
     r = anonymize(EXEMPLE)
     sans_date = [e for e in r["detected_entities"] if e["type"] != "DATE"]
